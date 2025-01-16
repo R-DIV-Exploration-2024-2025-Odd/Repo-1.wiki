@@ -26,6 +26,7 @@ since the coefficient of rolling friction between the rubber wheels of the bot a
 ## Adapter selection:
 * POWER VALUE=2 * 5 * 1.2=12V
 * BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS
+* but since we need to run the bot with very slow speed,we prefer the 5V power value. 
 
 
 
