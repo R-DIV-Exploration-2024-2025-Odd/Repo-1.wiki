@@ -18,7 +18,7 @@
 since the coefficient of rolling friction between the rubber wheels of the bot and the ground id very less....it is considered as negligible
 * Total mass of the bot= 2.99 kg
 * The net force acting in Newtons is=2.99*9.8=29.30N
-* The total torque is(including the factor of safety as 1.5)=(force*radius of the wheel*factor of safety)=29.30*3.5*1.5=153.825 Nm
+* The total torque is(including the factor of safety as 1.5)=(force * radius of the wheel * factor of safety)=29.30 * 3.5 * 1.5=153.825 Nm
 * Therefore the motor selected is 
  1. 3 DC motors used of 60rpm =2 dc motors specifically choosen to drive the bot whereas
  2. 2 Servo motors(MG 996) used are used to lift the ploughing and leveling unit of the bot respectively.
